@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: rikkei-express-mcp-client
+  main:
+    banner-mode: "off"
+  ai:
+    openai:
+      api-key: "demo-key"
+
+logging:
+  config: classpath:logback-spring.xml
